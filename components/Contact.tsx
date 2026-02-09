@@ -33,7 +33,7 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.a
-                href="mailto:contact@qinglan-tech.com"
+                href="mailto:jerrykwok@qleco.cn"
                 whileHover={{ scale: 1.05, boxShadow: '0 0 50px rgba(6, 182, 212, 0.4)' }}
                 whileTap={{ scale: 0.98 }}
                 className="px-10 py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-primary-500 to-cyan-600 text-white font-medium shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 transition-all duration-300"
@@ -41,7 +41,7 @@ export default function Contact() {
                 发送邮件
               </motion.a>
               <motion.a
-                href="tel:+86"
+                href="tel:+8615807526562"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.98 }}
                 className="px-10 py-4 rounded-xl glass-card text-slate-200 font-medium border border-cyan-500/30 hover:border-cyan-500/60 hover:text-cyan-400 transition-all duration-300"
